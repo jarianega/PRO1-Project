@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/L01-Javaintro/L01-Javaintro.iml" filepath="$PROJECT_DIR$/L01-Javaintro/L01-Javaintro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L02-Shapes/L02-Shapes.iml" filepath="$PROJECT_DIR$/L02-Shapes/L02-Shapes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L03-Shapes/L03-Shapes.iml" filepath="$PROJECT_DIR$/L03-Shapes/L03-Shapes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L04-Classes/L04-Classes.iml" filepath="$PROJECT_DIR$/L04-Classes/L04-Classes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L05-Types/L05-Types.iml" filepath="$PROJECT_DIR$/L05-Types/L05-Types.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L06-If-else-Scanner/L06-If-else-Scanner.iml" filepath="$PROJECT_DIR$/L06-If-else-Scanner/L06-If-else-Scanner.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L07-Summ/L07-Summ.iml" filepath="$PROJECT_DIR$/L07-Summ/L07-Summ.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L08-Loops/L08-Loops.iml" filepath="$PROJECT_DIR$/L08-Loops/L08-Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L09-Loops/L09-Loops.iml" filepath="$PROJECT_DIR$/L09-Loops/L09-Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L10-11-Project1/L10-11-Project1.iml" filepath="$PROJECT_DIR$/L10-11-Project1/L10-11-Project1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L12-Arrays/L12-Arrays.iml" filepath="$PROJECT_DIR$/L12-Arrays/L12-Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L13-TwoDimArrays/L13-TwoDimArrays.iml" filepath="$PROJECT_DIR$/L13-TwoDimArrays/L13-TwoDimArrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L14-ArrayLists/L14-ArrayLists.iml" filepath="$PROJECT_DIR$/L14-ArrayLists/L14-ArrayLists.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L15-GUI/L15-GUI.iml" filepath="$PROJECT_DIR$/L15-GUI/L15-GUI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L16-GUI/L16-GUI.iml" filepath="$PROJECT_DIR$/L16-GUI/L16-GUI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L17-Specifications/L17-Specifications.iml" filepath="$PROJECT_DIR$/L17-Specifications/L17-Specifications.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L18-19-Project2/L18-19-Project2.iml" filepath="$PROJECT_DIR$/L18-19-Project2/L18-19-Project2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L20-Forbindelser/L20-Forbindelser.iml" filepath="$PROJECT_DIR$/L20-Forbindelser/L20-Forbindelser.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L21-Forbindelser/L21-Forbindelser.iml" filepath="$PROJECT_DIR$/L21-Forbindelser/L21-Forbindelser.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L22-Arkitektur/L22-Arkitektur.iml" filepath="$PROJECT_DIR$/L22-Arkitektur/L22-Arkitektur.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L23-Opsamling/L23-Opsamling.iml" filepath="$PROJECT_DIR$/L23-Opsamling/L23-Opsamling.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L27-Typehierarkier/L27-Typehierarkier.iml" filepath="$PROJECT_DIR$/L27-Typehierarkier/L27-Typehierarkier.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L28-Typehierarkier/L28-Typehierarkier.iml" filepath="$PROJECT_DIR$/L28-Typehierarkier/L28-Typehierarkier.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L29-Typehierarkier/L29-Typehierarkier.iml" filepath="$PROJECT_DIR$/L29-Typehierarkier/L29-Typehierarkier.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L30-Søgning/L30-Søgning.iml" filepath="$PROJECT_DIR$/L30-Søgning/L30-Søgning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L31-Sortering/L31-Sortering.iml" filepath="$PROJECT_DIR$/L31-Sortering/L31-Sortering.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L32-Filer og Exceptions/L32-Filer og Exceptions.iml" filepath="$PROJECT_DIR$/L32-Filer og Exceptions/L32-Filer og Exceptions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L33-Fletning/L33-Fletning.iml" filepath="$PROJECT_DIR$/L33-Fletning/L33-Fletning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L34-L36-Eksamenssæt/L34-L36-Eksamenssæt.iml" filepath="$PROJECT_DIR$/L34-L36-Eksamenssæt/L34-L36-Eksamenssæt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L34-L36-Repetition/L34-L36-Repetition.iml" filepath="$PROJECT_DIR$/L34-L36-Repetition/L34-L36-Repetition.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Semesterprøve/Semesterprøve.iml" filepath="$PROJECT_DIR$/Semesterprøve/Semesterprøve.iml" />
+    </modules>
+  </component>
+</project>
